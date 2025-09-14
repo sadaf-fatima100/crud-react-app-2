@@ -1,0 +1,92 @@
+/* App general styling */
+.app-container {
+    
+  text-align: center;
+  padding: 20px;
+  /* background: #435c75; */
+  min-height: 100vh;
+
+}
+
+.app-title {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+/* Posts grid */
+.posts-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+
+/* Each post card */
+.post-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+
+  display: flex;             /* 👈 Flexbox enable */
+flex-direction: column;    /* Column layout */
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+.post-title {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.post-body {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.label {
+  font-weight: bold;
+  color: #444;
+}
+
+/* Buttons row */
+.btn-group {
+  display: flex;
+  gap: 10px; /* 👈 thora gap buttons ke darmiyan */
+ margin-top: auto;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  /* position : relative; */
+  /* bottom:  -50px; */
+}
+
+.edit-btn {
+  background: #3498db;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #2980b9;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}

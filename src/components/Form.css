@@ -1,0 +1,160 @@
+:root{
+    --accent-1: #6d28d9;
+    --accent-2: #8b5cf6;
+    --muted: #6b7280;
+    --card-bg: rgba(255,255,255,0.85);
+    --glass-border: rgba(99,102,241,0.12);
+    --shadow: 0 8px 30px rgba(15,23,42,0.06);
+    --radius: 12px;
+    --fw-600: 600;
+    --fw-700: 700;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  
+  /* Form card */
+  .form-container {
+    max-width: 620px;
+    margin: 22px auto;
+    padding: 20px;
+    background: linear-gradient(180deg, var(--card-bg), rgba(250,250,255,0.6));
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--glass-border);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transform: translateZ(0); /* for smoother animation */
+  }
+  
+  /* Title */
+  .form-title {
+    font-size: 1.125rem;
+    font-weight: var(--fw-700);
+    color: #0f172a;
+    text-align: center;
+    margin-bottom: 2px;
+  }
+  
+  /* small helper */
+  .form-sub {
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  
+  /* Input group */
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .form-label {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  
+  /* Inputs */
+  .form-input,
+  .form-textarea {
+    width: 90%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #e6e9f2;
+    background: #fff;
+    font-size: 0.95rem;
+    transition: box-shadow .18s ease, border-color .18s ease, transform .08s ease;
+    color: #111827;
+    outline: none;
+    box-shadow: none;
+  }
+  
+  .form-input::placeholder,
+  .form-textarea::placeholder {
+    color: #9aa0b3;
+    font-weight: 500;
+  }
+  
+  /* Focus */
+  .form-input:focus,
+  .form-textarea:focus {
+    border-color: var(--accent-1);
+    box-shadow: 0 10px 30px rgba(99,102,241,0.08);
+    transform: translateY(-1px);
+  }
+  
+  /* Textarea specifics */
+  .form-textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.45;
+  }
+  
+  /* Actions row (button) */
+  .form-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Primary button */
+  .form-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: var(--fw-600);
+    font-size: 1rem;
+    color: #fff;
+    background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+    box-shadow: 0 8px 20px rgba(99,102,241,0.16);
+    transition: transform .12s ease, box-shadow .12s ease, opacity .12s;
+  }
+  
+  .form-btn:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(99,102,241,0.18); }
+  .form-btn:active { transform: translateY(0); }
+  
+  .form-btn[disabled] { opacity: 0.65; cursor: not-allowed; transform: none; box-shadow: none; }
+  
+  /* Loading spinner (use by adding class .loading or with disabled attr) */
+  .form-btn.loading::after {
+    content: "";
+    width: 18px;
+    height: 18px;
+    margin-left: 8px;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.28);
+    border-top-color: #fff;
+    animation: spin 0.9s linear infinite;
+  }
+  
+  /* small text link area */
+  .form-info {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    color: var(--muted);
+    padding: 18px;
+    font-size: 0.95rem;
+  }
+  
+  /* responsive */
+  @media (max-width: 520px){
+    .form-container { margin: 12px; padding: 14px; }
+    .form-btn { width: 100%; }
+  }
+  
+  /* spinner keyframes */
+  @keyframes spin { to { transform: rotate(360deg); } }
+  
